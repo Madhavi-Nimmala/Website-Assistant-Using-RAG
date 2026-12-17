@@ -1,0 +1,20 @@
+streamlit      # front end development
+python-dotenv   # to access the API key from the .env file
+langchain    # help to connect the Chromadb and LLM
+langchain-community  # help to chat with the LLM
+langchain-text-splitters # helps in chunking of data
+langchain-chroma  # help to connect langchain with chromadb
+langchain-huggingface  # to import embedding model
+langchain-groq  # to connect langchain with groq (to access LLM)
+chromadb  # our database
+unstructured   # help to handle the website unstructrue data
+sentence-transformers  # to access particular embedding model
+torch  
+transformers
+requests   # will help to access the data from web page
+beautifulsoup4   # to access data from website
+tiktoken    # help to count number of tokens in a chunk
+lxml   # to parse/access the website data
+pydantic  # used for data validation
+
+# pip install -r requirements.txt
